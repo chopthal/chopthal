@@ -14,4 +14,4 @@ Currently on parental leave in Jeju, experimenting with AI agent workflows and a
 - Trust structure (SSOT, hooks, fail-closed guards) over human memory.
 
 ---
-📝 Blog: [reasoner.kr](https://reasoner.kr) · 🧵 Threads: [@reasoner_log](https://www.threads.com/@reasoner_log)
+📝 Blog: [reasoner.kr](https://reasoner.kr)
